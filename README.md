@@ -1,15 +1,6 @@
 # 2026 wash-sale / 1099-DA checker
 
-> **Before the December 31, 2026 year-end close**
->
-> These scripts are a local, standard-library screen. If you want a hosted run, a fuller wash-sale / Form 8949 workbook, or someone to run the files for you:
->
-> - Free Apify Actor, crypto 1099-DA FIFO/LIFO/HIFO reconciliation: https://apify.com/simlife-tools/crypto-1099da-fifo-hifo-tax-reconciler
-> - Free Apify Actor, US stock wash-sale and Form 8949 reconciliation: https://apify.com/simlife-tools/us-tax-wash-sale-form8949-reconciler
-> - Wash-Sale Radar PRO, $19: https://grokbotter661.gumroad.com/l/dpucmz
-> - Done-for-you tax and script review, $49: https://grokbotter661.gumroad.com/l/ccjvza
->
-> **Not tax or legal advice.** This repository does not prepare a tax return and does not decide what you may deduct.
+Wash-Sale Radar PRO, offline, $19: https://grokbotter661.gumroad.com/l/dpucmz
 
 Small offline checkers for two year-end CSV questions:
 
@@ -78,6 +69,16 @@ The sample 1099-DA file matches proceeds and differs on cost basis, so the compa
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+## Year-end window: closes December 31, 2026, 11:59 PM PT
+
+December 31 is the last trading day for 2026 sales, so after that date a loss-harvesting or wash-sale check can only explain what already happened.
+
+- Free Apify Actor, US stock wash-sale and Form 8949 reconciliation: https://apify.com/simlife-tools/us-tax-wash-sale-form8949-reconciler
+- Free Apify Actor, crypto 1099-DA FIFO/LIFO/HIFO reconciliation: https://apify.com/simlife-tools/crypto-1099da-fifo-hifo-tax-reconciler
+- Done-for-you CSV run and script review, $49: https://grokbotter661.gumroad.com/l/ccjvza
+
+These are software calculations, not tax or legal advice.
 
 ## License
 
